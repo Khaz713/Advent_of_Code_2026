@@ -45,13 +45,9 @@ func main() {
 	num3, _ := strconv.Atoi(sortedInput[2].number)
 	fmt.Println(num1 * num2 * num3)
 
-	sortedInputReversed := make([]numbers, 0)
-	for i := len(sortedInput) - 1; i >= 0; i-- {
-		sortedInputReversed = append(sortedInputReversed, sortedInput[i])
-	}
-	num1Reversed, _ := strconv.Atoi(sortedInputReversed[0].number)
-	num2Reversed, _ := strconv.Atoi(sortedInputReversed[1].number)
-	num3Reversed, _ := strconv.Atoi(sortedInputReversed[2].number)
+	num1Reversed, _ := strconv.Atoi(sortedInput[len(sortedInput)-1].number)
+	num2Reversed, _ := strconv.Atoi(sortedInput[len(sortedInput)-2].number)
+	num3Reversed, _ := strconv.Atoi(sortedInput[len(sortedInput)-3].number)
 	fmt.Println(num1Reversed * num2Reversed * num3Reversed)
 
 }
