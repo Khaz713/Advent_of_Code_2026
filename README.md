@@ -12,3 +12,18 @@ Find the three least common numbers in the input file and multiply them together
 Measure the distance moved between indexes of letters in "roygbv" given a string of letters symbolizing destination of each move while always going right.
 ### Part 2
 Arrange given string of letters to achieve the longest possible distance.
+
+# Day 3
+### Part 1
+'#' Denotes corners of a square, find all of the straight squares in the grid.
+```
+#...#..
+.......
+..#...#
+.......
+#...#..
+.......
+..#...#
+```
+### Part 2
+Also find all the squares, including diagonal ones.
