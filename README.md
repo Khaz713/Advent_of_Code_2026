@@ -27,3 +27,9 @@ Arrange given string of letters to achieve the longest possible distance.
 ```
 ### Part 2
 Also find all the squares, including diagonal ones.
+
+# Day 4
+### Part 1
+Find the shortest repeating pattern in the string of letters ex.```b??vv?b?``` with the '?' acting as a wildcard. Combine all the lengths of shortest patterns.
+### Part 2
+Combine all the strings of letters into one string, find the shortest repeating pattern and return its length.
