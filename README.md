@@ -33,3 +33,10 @@ Also find all the squares, including diagonal ones.
 Find the shortest repeating pattern in the string of letters ex.```b??vv?b?``` with the '?' acting as a wildcard. Combine all the lengths of shortest patterns.
 ### Part 2
 Combine all the strings of letters into one string, find the shortest repeating pattern and return its length.
+
+# Day 5
+### Part 1
+Add up all the unique numbers you can get using maximum of 3 inputs from the given list of inputs.
+
+### Part 2
+Using the same list of inputs, add up all the unique numbers you can get without the limit on number of inputs, but with the numbers having less than 5 digits.
