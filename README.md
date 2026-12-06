@@ -40,3 +40,15 @@ Add up all the unique numbers you can get using maximum of 3 inputs from the giv
 
 ### Part 2
 Using the same list of inputs, add up all the unique numbers you can get without the limit on number of inputs, but with the numbers having less than 5 digits.
+
+# Day 6
+### Part 1
+Given list of connections between points, find the point that is in the middle of the grid.
+### Part 2
+Given the coordinates of 3 points in the same grid, find the coordinates of a point with a specific ID.
+
+# Day 7
+### Part 1
+Given list of instructions which when solved give you multiple named coordinates, find the coordinate named SHOVEL
+### Part 2 DNF
+Same as part 1, but you need to find the coordinate named X
