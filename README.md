@@ -52,3 +52,9 @@ Given the coordinates of 3 points in the same grid, find the coordinates of a po
 Given list of instructions which when solved give you multiple named coordinates, find the coordinate named SHOVEL
 ### Part 2 DNF
 Same as part 1, but you need to find the coordinate named X
+
+# Day 8
+### Part 1
+Generate a password from a seed and parameters.
+### Part 2
+Generate a password using much larger parameters.
