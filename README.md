@@ -58,3 +58,9 @@ Same as part 1, but you need to find the coordinate named X
 Generate a password from a seed and parameters.
 ### Part 2
 Generate a password using much larger parameters.
+
+# Day 9
+### Part 1
+Given a grid fill in all certain tiles based on instructions provided.
+### Part 2 DNF
+Fill in all tiles that are still missing after part 1 to form a single loop.
