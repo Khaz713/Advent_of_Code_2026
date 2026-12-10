@@ -64,3 +64,9 @@ Generate a password using much larger parameters.
 Given a grid fill in all certain tiles based on instructions provided.
 ### Part 2 DNF
 Fill in all tiles that are still missing after part 1 to form a single loop.
+
+# Day 10
+### Part 1
+Given multiple grids, each with multiple labyrinths to solve, find the shortest route through each labyrinth.
+### Part 2 DNF
+Find the shortest route through each grid while moving on all labyrinths in that grid simultaneously.
