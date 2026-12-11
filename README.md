@@ -70,3 +70,9 @@ Fill in all tiles that are still missing after part 1 to form a single loop.
 Given multiple grids, each with multiple labyrinths to solve, find the shortest route through each labyrinth.
 ### Part 2 DNF
 Find the shortest route through each grid while moving on all labyrinths in that grid simultaneously.
+
+# Day 11
+### Part 1
+Starting from ```2026``` follow instructions from input pseudocode and return the value.
+### Part 2
+Find how many different starting values would result in the final value being equal to ```2026```.
