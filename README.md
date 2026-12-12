@@ -76,3 +76,7 @@ Find the shortest route through each grid while moving on all labyrinths in that
 Starting from ```2026``` follow instructions from input pseudocode and return the value.
 ### Part 2
 Find how many different starting values would result in the final value being equal to ```2026```.
+
+# Day 12
+### Part 1 DNF
+Find the shortest path through a huge grid.
